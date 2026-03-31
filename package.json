@@ -1,0 +1,16 @@
+{
+  "name": "puppeteer-stealth-mcp",
+  "version": "1.0.0",
+  "description": "MCP server exposing puppeteer-extra with stealth plugin",
+  "type": "module",
+  "main": "server.ts",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "puppeteer": "^24.40.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0"
+  }
+}
